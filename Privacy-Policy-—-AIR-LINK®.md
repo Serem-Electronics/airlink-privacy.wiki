@@ -13,10 +13,9 @@ The app operates without a user account. It does not transmit the data it proces
 ## 3. Data Used
 
 To function properly, the app accesses the following data locally:
-
-    - information about detected Bluetooth devices, including their names, Bluetooth identifiers, and signal strength;
-    - measurements and technical information transmitted by the connected device;
-    - campaign information entered by the user, including names, labels, and the number of points. This data is used to detect devices, establish a connection, display received information, and manage campaigns.
+- information about detected Bluetooth devices, including their names, Bluetooth identifiers, and signal strength;
+- measurements and technical information transmitted by the connected device;
+- campaign information entered by the user, including names, labels, and the number of points. This data is used to detect devices, establish a connection, display received information, and manage campaigns.
 
 The app does not include any advertising, user tracking, or audience analytics tools.
 
