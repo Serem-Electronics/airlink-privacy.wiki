@@ -31,32 +31,48 @@ Sur Android 11 et les versions antérieures, Android exige également une autori
 
 Vous pouvez modifier ces autorisations dans les paramètres de votre appareil. Leur refus peut empêcher les fonctions Bluetooth de fonctionner.
 
-## 5. Stockage et conservation
+## 5. Sauvegarde, export et partage
 
-Les campagnes enregistrées sont conservées dans l’espace de stockage privé de l’application sur votre téléphone ou votre tablette, jusqu’à l’effacement des données de l’application ou sa désinstallation.
+Les campagnes et fichiers de mesures enregistrés par AirLink sont stockés dans l’espace de l’application sur votre appareil.
 
-Les informations affichées temporairement pendant une connexion ne sont pas conservées durablement, sauf lorsqu’une fonctionnalité prévoit explicitement leur enregistrement.
+Lorsque vous choisissez de partager un fichier CSV, AirLink le transmet à l’application ou au service que vous sélectionnez dans le menu de partage du système. Vous choisissez la destination et les destinataires. Le traitement de cette copie relève ensuite des conditions et de la politique de confidentialité du service concerné.
 
-Les éventuelles sauvegardes automatiques du système dépendent des réglages de votre appareil et des services de sauvegarde que vous utilisez. SEREM ne reçoit pas ces sauvegardes.
+Selon les réglages de votre appareil et de votre compte Apple ou Google, certaines données de l’application peuvent être incluses dans les sauvegardes du système, y compris dans le cloud. AirLink n’exploite pas de service de synchronisation cloud propre. Consultez les paramètres et les politiques des services de sauvegarde que vous utilisez.
 
-## 6. Export et partage
+SEREM ne vend pas les données de l’application et ne les communique pas à des partenaires publicitaires.
 
-À votre demande, l’application peut copier les campagnes dans le presse-papiers de votre appareil.
+## 6. Conservation et suppression des données locales
 
-Si vous collez ensuite ces informations dans une autre application ou les transmettez à une autre personne, vous choisissez leur destinataire. Leur traitement dépend alors du service ou de l’application utilisé.
+Les données sauvegardées localement restent sur votre appareil tant qu’elles n’ont pas été supprimées. L’application n’applique pas de durée d’expiration automatique aux campagnes et fichiers sauvegardés.
 
-AIR LINK® ne vend pas vos données et ne les transmet pas automatiquement à des tiers.
+Vous pouvez supprimer les définitions de campagne au moyen de la fonction de suppression disponible dans leur éditeur. Cette suppression n’efface pas nécessairement les fichiers CSV déjà créés, les copies exportées ou les données conservées dans l’équipement Bluetooth.
 
-## 7. Sécurité et suppression
+Pour supprimer l’ensemble des données locales, utilisez l’effacement des données de l’application lorsque votre système le propose, ou désinstallez complètement l’application. Sur iOS, choisissez « Supprimer l’app » plutôt que « Décharger l’app », qui peut conserver les documents et données.
 
-Les données enregistrées bénéficient des mécanismes de protection de l’espace privé des applications fournis par le système d’exploitation. Nous vous recommandons de protéger l’accès à votre appareil.
+Les copies partagées, les sauvegardes du système et les données de l’équipement doivent être supprimées séparément au moyen des fonctions propres aux services et appareils concernés. SEREM ne peut pas effacer à distance ces données.
 
-Sur Android, vous pouvez supprimer les données locales depuis les paramètres de l’appareil, en sélectionnant AIR LINK®, puis l’option d’effacement des données de stockage. La désinstallation supprime également les données locales de l’application.
+## 7. Contacts avec SEREM
 
-Les copies exportées, le contenu du presse-papiers et les sauvegardes éventuelles doivent être supprimés séparément dans les services concernés.
+Si vous contactez SEREM par e-mail ou lui transmettez volontairement un fichier, SEREM reçoit les informations présentes dans votre message : adresse e-mail, identité éventuelle, contenu et pièces jointes. N’envoyez que les informations nécessaires à votre demande.
 
-SEREM ne conserve aucune copie des données locales et ne peut donc ni les consulter, ni les restaurer, ni les supprimer à distance.
+Pour ces échanges, SEREM est responsable du traitement. Les données sont utilisées pour répondre à votre demande et assurer son suivi, sur le fondement de l’intérêt légitime de SEREM à traiter les sollicitations reçues ou, selon la demande, pour exécuter un contrat ou prendre des mesures précontractuelles à votre initiative.
 
-## 8. Modification des règles
+Elles sont accessibles aux personnes habilitées chez SEREM et aux prestataires techniques nécessaires à la messagerie et au traitement de la demande. Elles ne sont pas rendues publiques.
+
+Les données de correspondance sont conservées pendant le traitement de votre demande et son suivi. Une conservation supplémentaire peut être nécessaire pour respecter une obligation légale ou pour constater, exercer ou défendre un droit, pendant la durée applicable à cette obligation ou à ce droit.
+
+## 8. Vos droits
+
+Dans les conditions prévues par la réglementation applicable, vous pouvez demander l’accès à vos données personnelles, leur rectification, leur effacement ou la limitation de leur traitement. Vous pouvez également disposer d’un droit d’opposition et d’un droit à la portabilité, selon le traitement et sa base légale.
+
+Pour exercer vos droits sur les données détenues par SEREM, écrivez à info@serem-electronics.com ou à l’adresse postale indiquée ci-dessus. SEREM pourra demander les informations strictement nécessaires pour vérifier votre identité en cas de doute raisonnable.
+
+Pour les données conservées uniquement dans votre appareil, vous gardez la maîtrise de leur consultation, modification, export ou suppression au moyen des fonctions disponibles. Une demande adressée à SEREM ne lui donne pas accès à ces données.
+
+Si vous utilisez AirLink pour traiter des données personnelles dans le cadre de votre entreprise, il appartient à celle-ci de définir les usages autorisés et d’informer les personnes concernées.
+
+Vous pouvez introduire une réclamation auprès de la Commission nationale de l’informatique et des libertés (CNIL) : https://www.cnil.fr/fr/plaintes.
+
+## 9. Modification des règles
 
 Ces règles pourront être mises à jour pour refléter les évolutions de l’application. La date de mise à jour sera indiquée en tête du document. Toute nouvelle pratique concernant les données sera expliquée dans la version actualisée.
